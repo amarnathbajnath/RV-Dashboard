@@ -1,7 +1,7 @@
 [
   {
     "id": "quote-1798131646515",
-    "quoteNo": "RV-Q-2026-026",
+    "quoteNo": "RV-Q-2026-027",
     "customer": "Fareed Ali",
     "clientCompany": "",
     "address": "Penal",
@@ -275,7 +275,7 @@
     "markupPct": 15,
     "vatPct": 12.5,
     "createdAt": "2026-12-24T17:00:46.515Z",
-    "updatedAt": "2026-12-24T17:10:15.719Z"
+    "updatedAt": "2026-12-24T17:57:06.052Z"
   },
   {
     "id": "quote-1792002129746",
